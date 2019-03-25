@@ -1,2 +1,0 @@
-### Cost Estimation
-### Power Estimation
