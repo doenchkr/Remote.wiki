@@ -1,1 +1,1 @@
-Welcome to the Remote wiki!
+The goal of this assignment is to fully understand the workings of an infrared remote so that we may be able to apply these to our projects.
